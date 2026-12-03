@@ -1,0 +1,23 @@
+# R3 交付包：精确复现环境版本（这是实际跑出 R3 数值的环境）
+#
+# ⚠ 不要直接安装 repo/requirements.txt：那是上游 YOLOv12 的固定版本清单
+#   （torch==2.2.2 + flash_attn 预编译 wheel），与本次实验实际使用的环境不同。
+#
+# 建议：先按下面装好 torch（与 CUDA 匹配的 wheel），再 pip install -e repo 或逐个装其余包。
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.2.6
+PyYAML==6.0.2
+matplotlib==3.9.2
+opencv-python==4.10.0.84
+pandas==2.2.2
+scipy==1.14.1
+psutil==6.1.1
+thop==0.0.18.post20220504.dev0
+py-cpuinfo>=9.0.0
+tqdm==4.66.4
+Pillow>=10.3.0
+
+# 说明（实际运行记录）：
+#   python 3.12.4 | torch 2.6.0+cu124 | torchvision 0.21.0+cu124
+#   CUDA runtime 12.4 | cuDNN 9.1 | 驱动 560.35.03 / CUDA 12.6 | RTX 4090 (23 GB)

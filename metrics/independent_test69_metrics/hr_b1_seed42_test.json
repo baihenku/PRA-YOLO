@@ -1,0 +1,37 @@
+{
+  "split": "test",
+  "mAP50": 90.06,
+  "mAP50_95": 47.06,
+  "per_class_AP50": {
+    "missing_hole": 97.95,
+    "mouse_bite": 80.98,
+    "open_circuit": 94.91,
+    "short": 95.27,
+    "spur": 76.81,
+    "spurious_copper": 94.45
+  },
+  "fixed": {
+    "conf0.25": {
+      "P": 93.91,
+      "R": 87.63,
+      "F1": 90.66,
+      "FP": 17,
+      "FN": 37,
+      "GT": 299,
+      "FPPI": 0.246,
+      "images": 69
+    },
+    "conf0.5": {
+      "P": 97.67,
+      "R": 84.28,
+      "F1": 90.48,
+      "FP": 6,
+      "FN": 47,
+      "GT": 299,
+      "FPPI": 0.087,
+      "images": 69
+    }
+  },
+  "P_bestF1": 94.3,
+  "R_bestF1": 85.7
+}

@@ -1,0 +1,12 @@
+{
+  "original_training_environment": {
+    "python": "3.12.4",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "numpy": "2.2.6",
+    "cuda_runtime": "12.4",
+    "gpu": "NVIDIA RTX 4090 23GB"
+  },
+  "source": "R3 bundle PROVENANCE.json",
+  "note": "On macOS, install a platform-compatible PyTorch build instead of CUDA wheels."
+}

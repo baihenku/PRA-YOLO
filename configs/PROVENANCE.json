@@ -1,0 +1,71 @@
+{
+  "bundle": "R3 参数扫描交付包",
+  "created": "2026-11-03",
+  "model": "yolov12n + AdaptiveResidualBiFPN (R3)",
+  "base_repo": "https://github.com/sunsmarterjie/yolov12",
+  "base_commit": "64d5ffc6db35a1bde446689ab8450ecd43475e00",
+  "license": "AGPL-3.0 (derived work)",
+  "reconstruction": "R3 仓库由固定提交 + 4 个融合模块 + tasks.py 两处确定性字符串补丁 + 由 yolov12n-baseline-reference.yaml 生成的模型 YAML 重建；6 个文件 SHA256 与原始实验 manifest 逐字节一致。",
+  "modified_files_sha256": {
+    "ultralytics/nn/tasks.py": "0c329f8a540ac6336550a9b483b735ffe6e7deab7a0b56b878c0ce58815f13d8",
+    "ultralytics/nn/modules/bifpn.py": "47985323336f9fbadf9290444c950cf050f011142ff6c5115ebb05c9de324291",
+    "ultralytics/nn/modules/bifpn_residual.py": "6906b834e3c443024c378b00a16653469055ea6ba9f0f19cad3dec326ca845b0",
+    "ultralytics/nn/modules/bifpn_adaptive.py": "40f859e708f841f021b8de8a6e73d0925e2162d4f9a3956e696ed743569329ce",
+    "ultralytics/nn/modules/bifpn_adaptive_residual.py": "bd9c2249b64246297f7e5759ed510734950b4e614a07cd070012c5d9a5274434",
+    "ultralytics/cfg/models/v12/yolov12n-bifpn-r3-staged.yaml": "536bb382831ed0d93cb98367103fd17792b7b68c8749ded2c6c91c3f8965627e"
+  },
+  "cooc_init_weights": {
+    "file": "weights/yolov12n.pt",
+    "sha256": "419ff3dca37d69bacc93a50fa0c186a1c6f9fe62fae0f108b0872829689e9ca6"
+  },
+  "published_reference_val_metrics": {
+    "pcb": {
+      "precision": 0.960551,
+      "recall": 0.931306,
+      "map50": 0.96361,
+      "map50_95": 0.517555,
+      "parameters": 2775911,
+      "gflops_thop": 7.198077,
+      "inference_ms": 8.077,
+      "inference_fps": 123.8
+    },
+    "neu": {
+      "precision": 0.778365,
+      "recall": 0.731409,
+      "map50": 0.778564,
+      "map50_95": 0.458067,
+      "parameters": 2775911,
+      "gflops_thop": 7.198077,
+      "inference_ms": 7.708,
+      "inference_fps": 129.74
+    }
+  },
+  "dataset_split_fingerprints": {
+    "pcb": {
+      "counts": {
+        "train": 555,
+        "val": 69,
+        "test": 69
+      },
+      "split_manifest_md5": "3cb48b344dcf3859137ed2a267338b49",
+      "objects_total": 2953
+    },
+    "neu": {
+      "counts": {
+        "train": 1260,
+        "val": 270,
+        "test": 270
+      },
+      "split_manifest_md5": "7f6e7a5862708d46ac7bbab1f65e41d8",
+      "objects_total": 4189
+    }
+  },
+  "environment_that_produced_published_numbers": {
+    "python": "3.12.4",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "numpy": "2.2.6",
+    "cuda_runtime": "12.4",
+    "gpu": "RTX 4090 23GB"
+  }
+}
